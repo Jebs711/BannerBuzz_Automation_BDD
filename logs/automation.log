@@ -1,0 +1,28 @@
+2026-04-30 15:29:58 INFO  CommonUtility:60 - Navigating to URL: https://www.bannerbuzz.com/step-and-repeat-banners/p
+2026-04-30 15:30:08 INFO  ProductDetailsPage:106 - Product price : 6.99
+2026-04-30 15:30:08 INFO  CSVFileUtility:102 - Header : [Product]
+2026-04-30 15:30:08 INFO  CSVFileUtility:102 - Header : [Product_URL]
+2026-04-30 15:30:08 INFO  CSVFileUtility:102 - Header : [Product_Price (in $)]
+2026-04-30 15:30:09 INFO  BrowserFactory:127 - Browser closed
+2026-04-30 15:30:10 INFO  CommonUtility:60 - Navigating to URL: https://www.bannerbuzz.com/feather-flags/p
+2026-04-30 15:30:20 INFO  ProductDetailsPage:106 - Product price : 35.99
+2026-04-30 15:30:20 INFO  CSVFileUtility:102 - Header : [Product]
+2026-04-30 15:30:20 INFO  CSVFileUtility:102 - Header : [Product_URL]
+2026-04-30 15:30:20 INFO  CSVFileUtility:102 - Header : [Product_Price (in $)]
+2026-04-30 15:30:21 INFO  BrowserFactory:127 - Browser closed
+2026-04-30 15:30:22 INFO  CommonUtility:60 - Navigating to URL: https://www.bannerbuzz.com/trade-show-canopy-kit/p
+2026-04-30 15:30:32 INFO  ProductDetailsPage:106 - Product price : 1700.00
+2026-04-30 15:30:32 INFO  CSVFileUtility:102 - Header : [Product]
+2026-04-30 15:30:32 INFO  CSVFileUtility:102 - Header : [Product_URL]
+2026-04-30 15:30:32 INFO  CSVFileUtility:102 - Header : [Product_Price (in $)]
+2026-04-30 15:30:32 INFO  BrowserFactory:127 - Browser closed
+2026-04-30 15:30:34 INFO  CommonUtility:60 - Navigating to URL: https://www.bannerbuzz.com/step-and-repeat-banners/p
+2026-04-30 15:30:44 INFO  ProductDetailsPage:106 - Product price : 6.99
+2026-04-30 15:30:47 INFO  BrowserFactory:127 - Browser closed
+2026-04-30 15:30:48 INFO  CommonUtility:60 - Navigating to URL: https://www.bannerbuzz.com/feather-flags/p
+2026-04-30 15:30:58 INFO  ProductDetailsPage:106 - Product price : 35.99
+2026-04-30 15:30:58 INFO  BrowserFactory:127 - Browser closed
+2026-04-30 15:31:00 INFO  CommonUtility:60 - Navigating to URL: https://www.bannerbuzz.com/trade-show-canopy-kit/p
+2026-04-30 15:31:09 INFO  ProductDetailsPage:106 - Product price : 1700.00
+2026-04-30 15:31:10 INFO  BrowserFactory:127 - Browser closed
+2026-04-30 15:31:10 INFO  CommonUtility:600 - Getting file list from folder : ./target/jsonReports/
